@@ -1,0 +1,14 @@
+numpy
+pickle-mixin
+streamlit
+seaborn
+pandas
+matplotlib
+scikit_learn
+tensorflow
+keras
+opencv_python_headless
+fastapi
+uvicorn
+google-generativeai
+python-dotenv
